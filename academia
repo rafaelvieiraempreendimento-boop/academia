@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complexo Esportivo | Natação, Futebol e Musculação</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <nav class="bg-blue-900 text-white p-4 sticky top-0 z-50 shadow-md">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold italic text-yellow-400">NOME DO COMPLEXO</h1>
+            <div class="hidden md:flex space-x-6">
+                <a href="#modalidades" class="hover:text-yellow-400">Modalidades</a>
+                <a href="#sobre" class="hover:text-yellow-400">Sobre Nós</a>
+                <a href="https://wa.me/SEU_NUMERO_AWS" class="bg-green-500 px-4 py-2 rounded-full font-bold">Falar com o Robô</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-blue-800 text-white py-20 px-4 text-center bg-cover bg-center" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');">
+        <h2 class="text-4xl md:text-6xl font-extrabold mb-4">Saúde e Esporte em um só lugar</h2>
+        <p class="text-xl mb-8">Natação Infantil, Futebol Society, Musculação e muito mais.</p>
+        <a href="https://wa.me/SEU_NUMERO_AWS?text=Quero+conhecer+os+planos" class="bg-yellow-500 text-blue-900 px-8 py-4 rounded-full text-xl font-black hover:bg-yellow-400 transition transform hover:scale-105">AGENDAR AULA EXPERIMENTAL</a>
+    </header>
+
+    <section id="modalidades" class="container mx-auto py-16 px-4">
+        <h3 class="text-3xl font-bold text-center mb-12 text-blue-900">Nossas Atividades</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-blue-500 text-center">
+                <i class="fas fa-swimmer text-4xl text-blue-500 mb-4"></i>
+                <h4 class="text-xl font-bold mb-2">Natação & Hidro</h4>
+                <p class="text-gray-600 mb-4">Metodologia exclusiva para bebês, crianças e adultos.</p>
+                <a href="https://wa.me/SEU_NUMERO_AWS?text=Info+Natacao" class="text-blue-500 font-bold hover:underline">Ver horários →</a>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-green-500 text-center">
+                <i class="fas fa-futbol text-4xl text-green-500 mb-4"></i>
+                <h4 class="text-xl font-bold mb-2">Escolinha de Futebol</h4>
+                <p class="text-gray-600 mb-4">Treinamentos técnicos para formar os craques do amanhã.</p>
+                <a href="https://wa.me/SEU_NUMERO_AWS?text=Info+Futebol" class="text-green-500 font-bold hover:underline">Ver turmas →</a>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-yellow-500 text-center">
+                <i class="fas fa-stadium text-4xl text-yellow-600 mb-4"></i>
+                <h4 class="text-xl font-bold mb-2">Campo Society</h4>
+                <p class="text-gray-600 mb-4">Locação para grupos e mensalistas. Gramado profissional.</p>
+                <a href="https://wa.me/SEU_NUMERO_AWS?text=Info+Campo" class="text-yellow-600 font-bold hover:underline">Reservar Horário →</a>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-lg border-b-4 border-red-500 text-center">
+                <i class="fas fa-dumbbell text-4xl text-red-500 mb-4"></i>
+                <h4 class="text-xl font-bold mb-2">Musculação</h4>
+                <p class="text-gray-600 mb-4">Equipamentos modernos e instrutores qualificados.</p>
+                <a href="https://wa.me/SEU_NUMERO_AWS?text=Info+Musculacao" class="text-red-500 font-bold hover:underline">Ver Planos →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-10 text-center">
+        <p class="mb-4">&copy; 2026 Nome do Seu Complexo - Todos os direitos reservados.</p>
+        <div class="flex justify-center space-x-4">
+            <i class="fab fa-instagram text-2xl cursor-pointer hover:text-pink-500"></i>
+            <i class="fab fa-facebook text-2xl cursor-pointer hover:text-blue-500"></i>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/SEU_NUMERO_AWS" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition-all z-50">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+</body>
+</html>
